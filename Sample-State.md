@@ -51,7 +51,8 @@
         phoneNumber: '425-449-2096',
         cuisine: 'Bakery',
         reviewIds:  [1, 13, 17, 29],
-        rating: 4
+        rating: 4,
+        photos: ['1.jpg', '2.jpg', '3.jpg']
       },
       2: {
         id: 2,
@@ -60,7 +61,8 @@
         phoneNumber: '425-444-8888',
         cuisine: 'Cafe',
         reviewIds: [2, 23, 29],
-        rating: 3
+        rating: 3,
+        photos: ['1.jpg', '2.jpg', '3.jpg']
       }
     }
 
