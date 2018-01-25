@@ -1,12 +1,10 @@
 ## Functional Component Hierarchy
 
-`
-* Root
-  * App
-    * Navbar
-    * MainPage
-    * Footer
-`
+* `Root`
+  * `App`
+    * `Navbar`
+    * `MainPage`
+    * `Footer`
 
 #### Session
 * SessionFormContainer + SessionForm
