@@ -6,8 +6,6 @@
     * MainPage
     * Footer
 
-<font color="red">This is some text!</font>
-
 #### Session
 * SessionFormContainer + SessionForm
   * Route: /login & /signup
