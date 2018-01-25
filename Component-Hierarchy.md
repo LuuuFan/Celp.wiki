@@ -5,6 +5,7 @@
     * Navbar
     * MainPage
     * Footer
+`<hr>`
 
 #### Session
 * SessionFormContainer + SessionForm
