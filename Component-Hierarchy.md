@@ -40,4 +40,4 @@
 
 #### NavBar
 * BusinessSearchIndexContainer + BusinessSearchIndex
-* SessionButtonsContainer + SessionButtons
+* NavBarContainer + NavBar
