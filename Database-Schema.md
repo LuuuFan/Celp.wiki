@@ -1,7 +1,9 @@
-### Business
-
-
 ### Users
+| ColumnName    | DataType      | Details  |
+| ------------- |:-------------:| --------:|
+
+
+### Biz
 
 ### Images
 
