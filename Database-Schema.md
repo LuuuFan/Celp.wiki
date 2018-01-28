@@ -1,6 +1,7 @@
-### Users
+### Users****
 | ColumnName    | DataType      | Details  |
 | ------------- |:-------------:| --------:|
+| id            | integer       | not null, primary key|
 
 
 ### Biz
