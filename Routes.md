@@ -1,1 +1,37 @@
-page for Routes
+## HTML
+
+* GET / StaticPagesController#index
+
+## API Endpoints
+
+### Users
+
+* GET /api/users/id - user information
+* POST /api/users - sign up
+
+### Reviews
+
+* GET /api/biz/:biz/reviews/ - list of business reviews
+* GET /api/users/:user_id/reviews/ - list of user reviews
+* POST /api/biz/:biz_id/reviews - create review
+* PATCH/UPDATE api/biz/:biz_id/reviews/:reviews_id - edit review
+* DELETE api/biz/:biz_id/reviews/:reviews_id - delete review
+
+### Business
+
+* GET /api/biz/:biz_id(:business_name)/ - business show page
+* POST /api/biz - create business (bonus)
+
+### Search
+
+* GET /api/search - search results show page
+
+### Frontend Routes
+
+* /login
+* /singup
+* /{username}
+* /{username}/reviews
+* /biz/{biz_name || biz_id}
+* /write_review/{biz_name || biz_id}
+* {location}
