@@ -6,21 +6,21 @@
         username: 'Luuu Fan',
         email: 'LuFan@gmail.com',
         profileUrl: 'profile1.jpg',
-        reviews: [2, 5, 7, 9]
+        reviewIds: [2, 5, 7, 9]
        },
       2: {
         id: 2,
         username: 'ShaSha Fan',
         email: 'ShashaFan@gmail.com',
         profileUrl: 'profile2.jpg',
-        reviews: [3]
+        reviewIds: [3]
       },
       3: {
         id: 3,
         username: 'Night Fan',
         email: 'Padma@bravo.org',
         profileUrl: 'profile3.jpg,
-        reviews: [1]
+        reviewIds: [1]
       }
     }
 
