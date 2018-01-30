@@ -17,7 +17,6 @@
 |biz_name|string|not null|
 |address|string|not null, unique|
 |city|string|not null|
-|img_url|string|(bonus)|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
