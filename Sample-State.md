@@ -50,7 +50,7 @@
         cuisine: 'Bakery',
         reviewIds:  [1, 13, 17, 29],
         rating: 4,
-        imgIds: ['1.jpg', '2.jpg', '3.jpg']
+        imgIds: [101, 201, 301]
       },
       2: {
         id: 2,
@@ -60,19 +60,19 @@
         cuisine: 'Cafe',
         reviewIds: [2, 23, 29],
         rating: 3,
-        imgIds: ['1.jpg', '2.jpg', '3.jpg']
+        imgIds: [401, 501, 601]
       }
     }
 
     img: {
-      1: {
-        id: 1,
+      101: {
+        id: 101,
         url: 'sungrass.bakery.jpg',
         bussinessId: 1,
         userId: 1
       },
-      2: {
-        id: 1,
+      201: {
+        id: 201,
         url: 'cat.cafe.jpg',
         bussinessId: 2,
         userId: 3
@@ -97,4 +97,4 @@
         }
       }
    }
-}```
+}
