@@ -9,19 +9,28 @@
 #### Session
 * SessionFormContainer + SessionForm
   * Route: /login & /signup
-  * State: error
+  * State: session: currentUser, errors
+
+#### User
+* UserContainer + User
+  * Route: /:username, /:username/reviews 
+  * State: entities: users
 
 #### Business
 * BusinessShowContainer + BusinessShow
   * Route: /business/:id
-* BusineesFormContainer + BusinessForm
+  * State: entities: bussiness, entities: img
+
+* BusinessFormContainer + BusinessForm
   * Route: /business
+  * State: entities: businesses, entities: img
+
 
 #### Reviews
 * ReviewIndexContainer + ReviewIndex
   * Route: /business/:id/reviews
-  * Components
     * ReviewIndexItem
+    * State: entities: reviews
 * ReviewShowContainer + ReviewShow
   * Route: /reviews/:id
 * ReviewFormContainer + ReviewForm
@@ -30,6 +39,7 @@
 #### Search
 * BusinessSearchIndexContainer + BusinessSearchIndex
   * Route: /business
+  * State: entities: business
   * Components
     * BusinessSearchIndexItem
 
@@ -37,7 +47,4 @@
 * MapSearchIndexContainer + MapSearchIndex
   * Components
     * BusinessSearchIndexItem
-
-#### NavBar
-* BusinessSearchIndexContainer + BusinessSearchIndex
-* NavBarContainer + NavBar
+  * State: entities: business
