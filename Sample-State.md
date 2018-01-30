@@ -20,7 +20,7 @@
         id: 3,
         username: 'Night Fan',
         email: 'Padma@bravo.org',
-        profileUrl: 'profile3.jpg,
+        profileUrl: 'profile3.jpg',
         reviewIds: [1]
       }
     }
@@ -46,7 +46,7 @@
       1: {
         id: 1,
         name: 'Sungrass Bakery',
-        address: '1730 O'farrell St San Francisco',
+        address: "1730 O'farrell St San Francisco",
         phoneNumber: '425-449-2096',
         cuisine: 'Bakery',
         reviewIds:  [1, 13, 17, 29],
@@ -56,7 +56,7 @@
       2: {
         id: 2,
         name: 'Shasha Cat Cafe',
-        address: '1730 O'farrell St San Francisco',
+        address: "1730 O'farrell St San Francisco",
         phoneNumber: '425-444-8888',
         cuisine: 'Cafe',
         reviewIds: [2, 23, 29],
