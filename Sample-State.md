@@ -1,7 +1,5 @@
-{
-
+```{
   entities: {
-
     users: {
       1: {
         id: 1,
@@ -26,7 +24,7 @@
       }
     }
 
-    reviews {
+    reviews: {
       1:  {
         id: 1,
         body: 'Great service and good food. ',
@@ -43,7 +41,7 @@
       }
     }
 
-    businesses {
+    businesses: {
       1: {
         id: 1,
         name: 'Sungrass Bakery',
@@ -52,7 +50,7 @@
         cuisine: 'Bakery',
         reviewIds:  [1, 13, 17, 29],
         rating: 4,
-        photos: ['1.jpg', '2.jpg', '3.jpg']
+        imgIds: ['1.jpg', '2.jpg', '3.jpg']
       },
       2: {
         id: 2,
@@ -62,11 +60,11 @@
         cuisine: 'Cafe',
         reviewIds: [2, 23, 29],
         rating: 3,
-        photos: ['1.jpg', '2.jpg', '3.jpg']
+        imgIds: ['1.jpg', '2.jpg', '3.jpg']
       }
     }
 
-    img {
+    img: {
       1: {
         id: 1,
         url: 'sungrass.bakery.jpg',
@@ -82,21 +80,21 @@
     }
 
     ui: {
-      loading: true / false,
-      errors: {
+      loading: true / false,    
+    }
+
+    errors: {
         login: ["Incorrect username/password combination"],
         starRating: ["Please select star rating"],
         reviewBody: ["Please add a review before submitting"]
-      }
     }
 
     session: {
-      currentUser {
-      username: 'shasha',
-      id: 3,
-      profileUrl: 'shasha.jpg',
+      currentUser: {
+        username: 'shasha',
+        id: 3,
+        profileUrl: 'shasha.jpg',
+        }
       }
-    }
-  }
-
-}
+   }
+}```
