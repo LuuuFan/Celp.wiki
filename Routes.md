@@ -14,8 +14,8 @@
 * `GET /api/biz/:biz/reviews/` - list of business reviews
 * `GET /api/users/:user_id/reviews/` - list of user reviews
 * `POST /api/biz/:biz_id/reviews` - create review
-* `PATCH/UPDATE api/biz/:biz_id/reviews/:reviews_id` - edit review
-* `DELETE api/biz/:biz_id/reviews/:reviews_id` - delete review
+* `PATCH/UPDATE api/reviews/:reviews_id` - edit review
+* `DELETE api/reviews/:reviews_id` - delete review
 
 ### Business
 
