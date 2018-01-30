@@ -14,7 +14,7 @@
 | ColumnName    | DataType      | Details   |
 | :------------:|:-------------:| :--------:|
 |id|integer|not null, primary key|
-|biz_name|string|not null|
+|biz_name|string|not null, indexed|
 |address|string|not null, unique|
 |city|string|not null|
 |created_at|datetime|not null|
