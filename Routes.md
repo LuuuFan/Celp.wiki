@@ -19,7 +19,7 @@
 
 ### Business
 
-* `GET /api/biz/:biz_id(:business_name)` - business show page
+* `GET /api/biz/:biz_id(:biz_name)` - business show page
 * `POST /api/biz` - create business (bonus)
 
 ### Search
@@ -32,7 +32,7 @@
 * `/signup` - signup page
 * `/:username` - user detail page
 * `/:username/reviews` - user detail - reviews page
-* `/biz/:biz_name || :biz_id` - biz show page
-* `/write_review/:biz_name || :biz_id` - write review for biz page
+* `/biz/:biz_name` or `/biz/:biz_id` - biz show page
+* `/write_review/:biz_name` or `/biz/:biz_id` - write review for biz page
 * `/:location` - show nearby biz page (maybe combine with search page?)
 * `/:search` - show search result page
