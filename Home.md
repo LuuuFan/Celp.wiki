@@ -1,5 +1,7 @@
 Welcome to the Celp wiki!
 
+[Live Demo](https://celp.herokuapp.com/#/)
+
 # Celp Proposal
 
 * [MVP List](https://github.com/LuuuFan/Celp/wiki/MVP-List)
