@@ -25,6 +25,6 @@ Celp, a Yelp clone, is an application that provides a searchable database of con
 * User friendly interface
 #### 6. Map (1 day)
 * Will show the business on the map 
-* Will allow the user to find directions to the location
+* Will allow the user to find directions to the location (bonus)
 * When adequately seeded, able to demonstrate the feature
 #### 7. A production README (0.5 days)
